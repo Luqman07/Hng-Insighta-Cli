@@ -1,0 +1,24 @@
+{
+  "name": "insighta",
+  "version": "1.0.0",
+  "description": "Insighta Labs+ CLI",
+  "main": "src/index.js",
+  "bin": {
+    "insighta": "./src/index.js"
+  },
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "chalk": "^4.1.2",
+    "cli-table3": "^0.6.5",
+    "commander": "^12.1.0",
+    "dotenv": "^17.4.2",
+    "node-fetch": "^2.7.0",
+    "open": "^8.4.2"
+  }
+}
